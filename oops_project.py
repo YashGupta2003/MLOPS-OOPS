@@ -65,8 +65,6 @@ Welcome to chatbook, please select an option:
             print("You need to sign in first.\n")
 
 
-if __name__ == "__main__":
-    obj = ChatBook()
-    obj.menu()
+ 
 
       

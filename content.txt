@@ -8,3 +8,5 @@
       code reusablity
       debugging
       easy to colab  
+
+5. End to end project (chatbook)
