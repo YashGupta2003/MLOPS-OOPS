@@ -10,3 +10,12 @@
       easy to colab  
 
 5. End to end project (chatbook)
+    function
+    magic method vs dunder method
+    self
+    You can create attribute outside class as well
+
+
+    encapsulation
+    getter setter.    to get the hidden attribute and to set the hidden attribute
+    static method

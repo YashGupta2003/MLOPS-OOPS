@@ -1,13 +1,33 @@
 class ChatBook:
 
+    __user_id=0
+
     def __init__(self):
+        self.__name = "Default_User"      
+        self.id=ChatBook.__user_id
+        ChatBook.__user_id += 1
+
         self.username = ""
         self.password = ""
         self.logged_in = False
 
+
+    def get_name(self):
+        return self.__name
+    
+    def set_name(self, value):
+        self.__name = value
+
     def menu(self):
         while True:
-            user_input = input(
+            user_input = input
+            
+            
+            
+            
+            
+            
+            (
                 '''
 Welcome to chatbook, please select an option:
 1. Press 1 to signup
